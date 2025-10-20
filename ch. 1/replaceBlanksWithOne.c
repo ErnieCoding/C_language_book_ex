@@ -1,3 +1,10 @@
+/*
+Chapter I
+Section 1.5.3
+
+Exercise 1-9. Write a program to copy its inputs to its outputs, replacing each string of one or more blanks by a single blank.
+*/
+
 #include <stdio.h>
 
 #define NONBLANK 'a'
