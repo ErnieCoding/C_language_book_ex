@@ -1,6 +1,6 @@
 /*
 Chapter I
-Section 1.5.4
+Section 1.5.3
 
 Exercise 1-8. Write a program to count blanks, tabs, and newlines.
 */
